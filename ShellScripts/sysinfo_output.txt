@@ -1,0 +1,24 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Harshn Singh
+Roll Number: 2601730295
+Date: Mon Nov 30 16:25:27 UTC 2026
+
+----- CPU INFORMATION -----
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Model name:                              AMD Ryzen 5 7535HS with Radeon Graphics
+NUMA node0 CPU(s):                       0-11
+
+----- MEMORY INFORMATION -----
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       609Mi       6.7Gi       4.2Mi       254Mi       6.8Gi
+
+----- TOP 3 CPU PROCESS -----
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           3  0.0  0.0   3680  2220 hvc0     S+   14:25   0:00 init-watcher
+_chrony      241  0.0  0.0  12096  2444 ?        S    14:25   0:00 /usr/sbin/chronyd -n -F 1 -x
+root         285  0.0  0.0   5492  2720 tty1     Ss+  14:25   0:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+
+Report generated successfully.
